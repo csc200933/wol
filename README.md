@@ -1,0 +1,1 @@
+## Wake On LAN 無線LAN未対応
